@@ -1,0 +1,6 @@
+{
+  "name": "RenderGrid AI — Phase 1 Setup",
+  "description": "Phase 1 project structure, environment setup workbench, scripts, LAN verification, and checklist for the RenderGrid AI distributed Blender rendering system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

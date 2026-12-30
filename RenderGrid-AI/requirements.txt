@@ -1,0 +1,30 @@
+# RenderGrid AI — Phase 1 & Phase 2 pinned dependencies (Python 3.11)
+# Install inside an activated virtual environment:
+#   pip install --upgrade pip
+#   pip install -r requirements.txt
+
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+email-validator==2.2.0
+python-dotenv==1.0.1
+python-multipart==0.0.20
+sqlalchemy==2.0.36
+alembic==1.14.0
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+redis==5.2.1
+requests==2.32.3
+httpx==0.28.1
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.1.3
+psutil==6.1.1
+nvidia-ml-py==12.560.30
+matplotlib==3.9.4
+joblib==1.4.2
+scipy==1.14.1
+Pillow==11.0.0
+pytest==8.3.4
+streamlit==1.41.1

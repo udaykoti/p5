@@ -1,0 +1,66 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime storage (uploads, rendered frames, generated videos)
+storage/*
+!storage/uploads/
+!storage/frames/
+!storage/videos/
+storage/uploads/*
+storage/frames/*
+storage/videos/*
+!storage/uploads/.gitkeep
+!storage/frames/.gitkeep
+!storage/videos/.gitkeep
+
+# Rendered artifacts anywhere in repo
+*.png
+*.jpg
+*.jpeg
+*.exr
+*.mp4
+*.mkv
+*.avi
+*.blend
+*.blend1
+
+# Machine learning saved models and large datasets
+machine_learning/saved_models/*
+!machine_learning/saved_models/.gitkeep
+*.pkl
+*.joblib
+*.onnx
+*.h5
+
+# Logs
+logs/
+*.log
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
